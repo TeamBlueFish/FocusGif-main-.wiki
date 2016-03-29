@@ -1,1 +1,1 @@
-![FocusGif](http://i1.imageban.ru/out/2016/03/08/3fb769321e5e3c8fdcb5409ef79d0a6c.jpg)
+![FocusGif](http://i6.imageban.ru/out/2016/03/30/8b0834ffc989ba496deb6c2813c48590.jpg)
