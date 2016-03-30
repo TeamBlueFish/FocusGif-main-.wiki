@@ -1,0 +1,9 @@
+Программа FocusGif написана на языке программирования C#. 
+
+События MouseMove, MouseDown, RightMouseButton_Click, MouseUp, button_Click - обеспечивают воздействие пользователя на элементы управления.
+
+PictureBox1_Paint - Визуализация формы и рисунка.
+
+createProject - Создание проекта.
+
+createButtonForKadr - Создание эскиза для каждого кадра в панели кадров.
